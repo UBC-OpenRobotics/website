@@ -55,7 +55,10 @@ The fast motor loop runs at roughly 1 kHz, while the haptic model is updated at 
 <div class="max-w-4xl mx-auto my-12">
   <img src="{{ '/assets/images/hapticknob/control-loops.svg' | relative_url }}"
        alt="Haptic Knob control loop diagram"
-       class="w-full rounded-lg shadow-lg border border-gray-200 bg-white p-4">
+       class="w-full rounded-lg shadow-lg border border-gray-200 bg-white p-4 dark:hidden">
+  <img src="{{ '/assets/images/hapticknob/control-loops-dark.svg' | relative_url }}"
+       alt="Haptic Knob control loop diagram"
+       class="w-full rounded-lg shadow-lg border border-gray-700 bg-gray-900 p-4 hidden dark:block">
   <p class="text-center text-sm text-gray-600 dark:text-gray-400 mt-2">Dual-loop control architecture: outer haptic model loop and inner current control loop.</p>
 </div>
 
