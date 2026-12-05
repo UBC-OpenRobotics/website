@@ -64,21 +64,25 @@ The fast motor loop runs at roughly 1 kHz, while the haptic model is updated at 
 
 ### See it in action
 
-<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-3xl mx-auto my-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto my-8">
   <figure class="m-0">
-    <video controls playsinline preload="metadata"
-           class="w-full rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 bg-black">
-      <source src="{{ '/assets/videos/hapticknob/demo-2.mp4' | relative_url }}" type="video/mp4">
-      Your browser does not support embedded video.
-    </video>
+    <iframe src="https://www.youtube.com/embed/x74LbdN7ew4"
+            title="Haptic Knob demo (latest)"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            class="w-full aspect-[9/16] rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 bg-black"></iframe>
     <figcaption class="text-center text-sm text-gray-600 dark:text-gray-400 mt-2">Haptic Knob demo (latest)</figcaption>
   </figure>
   <figure class="m-0">
-    <video controls playsinline preload="metadata"
-           class="w-full rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 bg-black">
-      <source src="{{ '/assets/videos/hapticknob/demo-1.mp4' | relative_url }}" type="video/mp4">
-      Your browser does not support embedded video.
-    </video>
+    <iframe src="https://www.youtube.com/embed/rOcKw9tTKhI"
+            title="Breadboard prototype demo"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+            class="w-full aspect-[9/16] rounded-lg shadow-lg border border-gray-200 dark:border-gray-700 bg-black"></iframe>
     <figcaption class="text-center text-sm text-gray-600 dark:text-gray-400 mt-2">Breadboard prototype demo</figcaption>
   </figure>
 </div>
