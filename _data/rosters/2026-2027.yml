@@ -7,8 +7,8 @@
 - id: captains
   name: Captains
   leads:
-    - { name: Nate Noguera, role: Co-Captain, photo: nate_noguera.JPG }
-    - { name: Patrick Delfin, role: Co-Captain, photo: patrick_delfin.png }
+    - { name: Nate Noguera, role: Co-Captain, photo: 2026-2027/nate_noguera.png }
+    - { name: Patrick Delfin, role: Co-Captain, photo: 2026-2027/patrick_delfin.JPG }
 
 - id: admin
   name: Admin
