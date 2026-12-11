@@ -86,11 +86,11 @@
   name: Communications & Telemetry
   short: Communications
   leads:
-    - { name: Mudasser Jalal, role: Lead, photo: mudasser_jalal.jpg }
+    - { name: Mudasser Jalal, role: Lead, photo: 2026-2027/mudasser_jalal.JPG }
   members:
-    - { name: Piyusha Satija, role: Member, photo: piyusha_satija.JPG }
-    - { name: Daniel Ko, role: Member }
+    - { name: Piyusha Satija, role: Member, photo: 2026-2027/piyusha_satija.JPG }
+    - { name: Tanishq Patel, role: Member, photo: 2026-2027/tanishq_patel.JPG }
+    - { name: Felix Ma, role: Member, photo: 2026-2027/felix_ma.JPG }
     - { name: Terry Deng, role: Member }
-    - { name: Felix Ma, role: Member }
-    - { name: Sharvya Verma, role: Member }
-    - { name: Tanishq Patel, role: Member }
+    - { name: Shravya Verma, role: Member }
+    - { name: Daniel Ko, role: Member }
