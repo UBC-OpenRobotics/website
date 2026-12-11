@@ -26,19 +26,19 @@
   name: Operator Haptic Exoskeleton
   short: Exoskeleton
   leads:
-    - { name: Andy Setiawan, role: Co-Lead, photo: andy_setiawan.JPG }
-    - { name: Kenneth Manohar, role: Co-Lead, photo: kenneth_manohar.png }
+    - { name: Andy Setiawan, role: Co-Lead, photo: 2026-2027/andy_setiawan_exo.JPG }
+    - { name: Kenneth Manohar, role: Co-Lead, photo: 2026-2027/kenneth_manohar.JPG }
   members:
-    - { name: Guanyu Zhu, role: Member, photo: guanyu_zhu.JPG }
-    - { name: Trieu Truong, role: Member, photo: trieu_truong.png }
-    - { name: Sharvari Dhuri, role: Member, photo: sharvari_dhuri.JPG }
-    - { name: Brian Madappilly, role: Member, photo: brian_madappilly.JPG }
-    - { name: Bradley Wong, role: Member, photo: bradley_wong.JPG }
-    - { name: Boswell Tsang, role: Member }
-    - { name: Daniel Xie, role: Member }
-    - { name: Grae Hansen, role: Member }
+    - { name: Guanyu Zhu, role: Member, photo: 2025-2026/guanyu_zhu.JPG }
+    - { name: Trieu Truong, role: Member, photo: 2026-2027/trieu_truong.JPG }
+    - { name: Sharvari Dhuri, role: Member, photo: 2026-2027/sharvari_dhuri.JPG }
+    - { name: Brian Madappilly, role: Member, photo: 2026-2027/brian_madappilly.JPG }
+    - { name: Bradley Wong, role: Member, photo: 2026-2027/bradley_wong.JPG }
+    - { name: Boswell Tsang, role: Member, photo: 2026-2027/boswell_tsang.JPG }
+    - { name: Daniel Xie, role: Member, photo: 2026-2027/daniel_xie.JPG }
+    - { name: Grae Hansen, role: Member, photo: 2026-2027/grae_hansen.JPG }
+    - { name: Leo Dronov, role: Member, photo: 2026-2027/leo_dronov.JPG }
     - { name: Ceyang Dong, role: Member }
-    - { name: Leo Dronov, role: Member }
 
 - id: motiontracking
   name: Operator Hand Motion Tracking
