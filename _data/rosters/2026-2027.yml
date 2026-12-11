@@ -15,12 +15,12 @@
   short: Admin
   section: admin
   members:
-    - { name: Ashley Gonzalez, role: Purchasing Coordinator }
-    - { name: Adam Chang, role: Web Developer }
-    - { name: Jose Damara Hadriana, role: Web Developer, photo: jose_damara_hadriana.jpg }
-    - { name: Michelle McClellan, role: Sponsorships Director }
-    - { name: Lacarmia Jia, role: Graphic Designer }
-    - { name: Andy Setiawan, role: Lab Manager, photo: andy_setiawan.JPG }
+    - { name: Michelle McClellan, role: Sponsorships Director, photo: 2026-2027/michelle_mcclellan.JPG }
+    - { name: Andy Setiawan, role: Lab Manager, photo: 2026-2027/andy_setiawan_admin.JPG }
+    - { name: Lacarmia Jia, role: Graphic Designer, photo: 2026-2027/lacarmia_jia.JPG }
+    - { name: Jose Damara Hadriana, role: Web Developer, photo: 2026-2027/jose_damara_hadriana.JPG }
+    - { name: Adam Chang, role: Web Developer, photo: 2026-2027/adam_chang.JPG }
+    - { name: Ashley Gonzalez, role: Purchasing Coordinator, photo: 2026-2027/ashley_gonzalez.JPG }
 
 - id: exoskeleton
   name: Operator Haptic Exoskeleton
