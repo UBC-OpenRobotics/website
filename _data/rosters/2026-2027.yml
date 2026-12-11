@@ -44,12 +44,12 @@
   name: Operator Hand Motion Tracking
   short: Motion Tracking
   leads:
-    - { name: Hasna Aulia, role: Lead, photo: hasna_aulia.jpeg }
+    - { name: Hasna Aulia, role: Lead, photo: 2026-2027/hasna_naila_aulia.JPG }
   members:
-    - { name: Bianca Li, role: Member, photo: bianca_li.jpeg }
-    - { name: Henry Van Weelderen, role: Member, photo: henry_van_weelderen.JPG }
-    - { name: Jose Damara Hadriana, role: Member, photo: jose_damara_hadriana.jpg }
-    - { name: Tiger Wang, role: Member }
+    - { name: Bianca Li, role: Member, photo: 2026-2027/bianca_li.JPG }
+    - { name: Henry Van Weelderen, role: Member, photo: 2025-2026/henry_van_weelderen.JPG }
+    - { name: Jose Damara Hadriana, role: Member, photo: 2026-2027/jose_damara_hadriana.JPG }
+    - { name: Tiger Wang, role: Member, photo: 2026-2027/tiger_wang.JPG }
     - { name: Yash Garg, role: Member }
     - { name: Srija Belide, role: Member }
 
