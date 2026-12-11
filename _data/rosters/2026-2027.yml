@@ -74,13 +74,13 @@
   name: Robot Force-Sensing End Effector
   short: End Effector
   leads:
-    - { name: Nam Ha, role: Lead, photo: nam_ha.jpg }
+    - { name: Nam Ha, role: Lead, photo: 2026-2027/nam_ha.JPG }
   members:
-    - { name: Danny Do, role: Member, photo: danny_do.JPG }
-    - { name: Lena Le, role: Member }
-    - { name: Pasariya Vorapanya, role: Member }
-    - { name: Yichen Liu, role: Member }
-    - { name: Mac Gao, role: Member }
+    - { name: Danny Do, role: Member, photo: 2025-2026/danny_do.JPG }
+    - { name: Lena Le, role: Member, photo: 2026-2027/lena_le.JPG }
+    - { name: Pasariya Vorapanya, role: Member, photo: 2026-2027/pasariya_vorapanya.JPG }
+    - { name: Yichen Liu, role: Member, photo: 2026-2027/yichen_liu.JPG }
+    - { name: Mac Gao, role: Member, photo: 2026-2027/mac_gao.JPG }
 
 - id: communications
   name: Communications & Telemetry
