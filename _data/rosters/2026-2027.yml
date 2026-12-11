@@ -57,18 +57,18 @@
   name: Robot 6DOF Arm
   short: Robot Arm
   leads:
-    - { name: Kevin Gao, role: Mechanical Lead, photo: kevin_gao.JPG }
-    - { name: Artur Kochetygov, role: Electrical Lead, photo: artur_kochetygov.jpg }
+    - { name: Kevin Gao, role: Mechanical Lead, photo: 2026-2027/kevin_gao.JPG }
+    - { name: Artur Kochetygov, role: Electrical Lead, photo: 2026-2027/artur_kochetygov.JPG }
   members:
-    - { name: Harry Nguyen, role: Member, photo: harry_nguyen.JPG }
-    - { name: Fiona Lin, role: Member, photo: fiona_lin.jpg }
-    - { name: Kathryne Zong, role: Member, photo: kathryne_zong.JPG }
-    - { name: Jacky Chan, role: Member }
-    - { name: Kimathy Tagoe, role: Member }
-    - { name: Isaac Maljaars, role: Member }
-    - { name: Steven Yuan, role: Member }
+    - { name: Harry Nguyen, role: Member, photo: 2026-2027/harry_nguyen.JPG }
+    - { name: Fiona Lin, role: Member, photo: 2026-2027/fiona_lin.JPG }
+    - { name: Kathryne Zong, role: Member, photo: 2026-2027/kathryne_zong.JPG }
+    - { name: Jacky Chan, role: Member, photo: 2026-2027/jacky_chan.JPG }
+    - { name: Kimathy Tagoe, role: Member, photo: 2026-2027/kimathy_tagoe.JPG }
+    - { name: Isaac Maljaars, role: Member, photo: 2026-2027/isaac_maljaars.JPG }
+    - { name: Steven Yuan, role: Member, photo: 2026-2027/steven_yuan.JPG }
+    - { name: Zhiwen Zhong, role: Member, photo: 2026-2027/zhiwen_zhong.JPG }
     - { name: Joao Pedro De Moraes Paes Landim, role: Member }
-    - { name: Zhiwen Zhong, role: Member }
 
 - id: endeffector
   name: Robot Force-Sensing End Effector
