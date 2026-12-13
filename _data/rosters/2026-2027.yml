@@ -7,49 +7,49 @@
 - id: captains
   name: Captains
   leads:
-    - { name: Nate Noguera, role: Co-Captain, photo: nate_noguera.JPG }
-    - { name: Patrick Delfin, role: Co-Captain, photo: patrick_delfin.png }
+    - { name: Nate Noguera, role: Co-Captain, photo: 2026-2027/nate_noguera.png }
+    - { name: Patrick Delfin, role: Co-Captain, photo: 2026-2027/patrick_delfin.JPG }
 
 - id: admin
   name: Admin
   short: Admin
   section: admin
   members:
-    - { name: Ashley Gonzalez, role: Purchasing Coordinator }
-    - { name: Adam Chang, role: Web Developer }
-    - { name: Jose Damara Hadriana, role: Web Developer, photo: jose_damara_hadriana.jpg }
-    - { name: Michelle McClellan, role: Sponsorships Director }
-    - { name: Lacarmia Jia, role: Graphic Designer }
-    - { name: Andy Setiawan, role: Lab Manager, photo: andy_setiawan.JPG }
+    - { name: Michelle McClellan, role: Sponsorships Director, photo: 2026-2027/michelle_mcclellan.JPG }
+    - { name: Andy Setiawan, role: Lab Manager, photo: 2026-2027/andy_setiawan_admin.JPG }
+    - { name: Lacarmia Jia, role: Graphic Designer, photo: 2026-2027/lacarmia_jia.JPG }
+    - { name: Jose Damara Hadriana, role: Web Developer, photo: 2026-2027/jose_damara_hadriana.JPG }
+    - { name: Adam Chang, role: Web Developer, photo: 2026-2027/adam_chang.JPG }
+    - { name: Ashley Gonzalez, role: Purchasing Coordinator, photo: 2026-2027/ashley_gonzalez.JPG }
 
 - id: exoskeleton
   name: Operator Haptic Exoskeleton
   short: Exoskeleton
   leads:
-    - { name: Andy Setiawan, role: Co-Lead, photo: andy_setiawan.JPG }
-    - { name: Kenneth Manohar, role: Co-Lead, photo: kenneth_manohar.png }
+    - { name: Andy Setiawan, role: Co-Lead, photo: 2026-2027/andy_setiawan_exo.JPG }
+    - { name: Kenneth Manohar, role: Co-Lead, photo: 2026-2027/kenneth_manohar.JPG }
   members:
-    - { name: Guanyu Zhu, role: Member, photo: guanyu_zhu.JPG }
-    - { name: Trieu Truong, role: Member, photo: trieu_truong.png }
-    - { name: Sharvari Dhuri, role: Member, photo: sharvari_dhuri.JPG }
-    - { name: Brian Madappilly, role: Member, photo: brian_madappilly.JPG }
-    - { name: Bradley Wong, role: Member, photo: bradley_wong.JPG }
-    - { name: Boswell Tsang, role: Member }
-    - { name: Daniel Xie, role: Member }
-    - { name: Grae Hansen, role: Member }
+    - { name: Guanyu Zhu, role: Member, photo: 2025-2026/guanyu_zhu.JPG }
+    - { name: Trieu Truong, role: Member, photo: 2026-2027/trieu_truong.JPG }
+    - { name: Sharvari Dhuri, role: Member, photo: 2026-2027/sharvari_dhuri.JPG }
+    - { name: Brian Madappilly, role: Member, photo: 2026-2027/brian_madappilly.JPG }
+    - { name: Bradley Wong, role: Member, photo: 2026-2027/bradley_wong.JPG }
+    - { name: Boswell Tsang, role: Member, photo: 2026-2027/boswell_tsang.JPG }
+    - { name: Daniel Xie, role: Member, photo: 2026-2027/daniel_xie.JPG }
+    - { name: Grae Hansen, role: Member, photo: 2026-2027/grae_hansen.JPG }
+    - { name: Leo Dronov, role: Member, photo: 2026-2027/leo_dronov.JPG }
     - { name: Ceyang Dong, role: Member }
-    - { name: Leo Dronov, role: Member }
 
 - id: motiontracking
   name: Operator Hand Motion Tracking
   short: Motion Tracking
   leads:
-    - { name: Hasna Aulia, role: Lead, photo: hasna_aulia.jpeg }
+    - { name: Hasna Aulia, role: Lead, photo: 2026-2027/hasna_naila_aulia.JPG }
   members:
-    - { name: Bianca Li, role: Member, photo: bianca_li.jpeg }
-    - { name: Henry Van Weelderen, role: Member, photo: henry_van_weelderen.JPG }
-    - { name: Jose Damara Hadriana, role: Member, photo: jose_damara_hadriana.jpg }
-    - { name: Tiger Wang, role: Member }
+    - { name: Bianca Li, role: Member, photo: 2026-2027/bianca_li.JPG }
+    - { name: Henry Van Weelderen, role: Member, photo: 2025-2026/henry_van_weelderen.JPG }
+    - { name: Jose Damara Hadriana, role: Member, photo: 2026-2027/jose_damara_hadriana.JPG }
+    - { name: Tiger Wang, role: Member, photo: 2026-2027/tiger_wang.JPG }
     - { name: Yash Garg, role: Member }
     - { name: Srija Belide, role: Member }
 
@@ -57,40 +57,40 @@
   name: Robot 6DOF Arm
   short: Robot Arm
   leads:
-    - { name: Kevin Gao, role: Mechanical Lead, photo: kevin_gao.JPG }
-    - { name: Artur Kochetygov, role: Electrical Lead, photo: artur_kochetygov.jpg }
+    - { name: Kevin Gao, role: Mechanical Lead, photo: 2026-2027/kevin_gao.JPG }
+    - { name: Artur Kochetygov, role: Electrical Lead, photo: 2026-2027/artur_kochetygov.JPG }
   members:
-    - { name: Harry Nguyen, role: Member, photo: harry_nguyen.JPG }
-    - { name: Fiona Lin, role: Member, photo: fiona_lin.jpg }
-    - { name: Kathryne Zong, role: Member, photo: kathryne_zong.JPG }
-    - { name: Jacky Chan, role: Member }
-    - { name: Kimathy Tagoe, role: Member }
-    - { name: Isaac Maljaars, role: Member }
-    - { name: Steven Yuan, role: Member }
+    - { name: Harry Nguyen, role: Member, photo: 2026-2027/harry_nguyen.JPG }
+    - { name: Fiona Lin, role: Member, photo: 2026-2027/fiona_lin.JPG }
+    - { name: Kathryne Zong, role: Member, photo: 2026-2027/kathryne_zong.JPG }
+    - { name: Jacky Chan, role: Member, photo: 2026-2027/jacky_chan.JPG }
+    - { name: Kimathy Tagoe, role: Member, photo: 2026-2027/kimathy_tagoe.JPG }
+    - { name: Isaac Maljaars, role: Member, photo: 2026-2027/isaac_maljaars.JPG }
+    - { name: Steven Yuan, role: Member, photo: 2026-2027/steven_yuan.JPG }
+    - { name: Zhiwen Zhong, role: Member, photo: 2026-2027/zhiwen_zhong.JPG }
     - { name: Joao Pedro De Moraes Paes Landim, role: Member }
-    - { name: Zhiwen Zhong, role: Member }
 
 - id: endeffector
   name: Robot Force-Sensing End Effector
   short: End Effector
   leads:
-    - { name: Nam Ha, role: Lead, photo: nam_ha.jpg }
+    - { name: Nam Ha, role: Lead, photo: 2026-2027/nam_ha.JPG }
   members:
-    - { name: Danny Do, role: Member, photo: danny_do.JPG }
-    - { name: Lena Le, role: Member }
-    - { name: Pasariya Vorapanya, role: Member }
-    - { name: Yichen Liu, role: Member }
-    - { name: Mac Gao, role: Member }
+    - { name: Danny Do, role: Member, photo: 2025-2026/danny_do.JPG }
+    - { name: Lena Le, role: Member, photo: 2026-2027/lena_le.JPG }
+    - { name: Pasariya Vorapanya, role: Member, photo: 2026-2027/pasariya_vorapanya.JPG }
+    - { name: Yichen Liu, role: Member, photo: 2026-2027/yichen_liu.JPG }
+    - { name: Mac Gao, role: Member, photo: 2026-2027/mac_gao.JPG }
 
 - id: communications
   name: Communications & Telemetry
   short: Communications
   leads:
-    - { name: Mudasser Jalal, role: Lead, photo: mudasser_jalal.jpg }
+    - { name: Mudasser Jalal, role: Lead, photo: 2026-2027/mudasser_jalal.JPG }
   members:
-    - { name: Piyusha Satija, role: Member, photo: piyusha_satija.JPG }
-    - { name: Daniel Ko, role: Member }
+    - { name: Piyusha Satija, role: Member, photo: 2026-2027/piyusha_satija.JPG }
+    - { name: Tanishq Patel, role: Member, photo: 2026-2027/tanishq_patel.JPG }
+    - { name: Felix Ma, role: Member, photo: 2026-2027/felix_ma.JPG }
     - { name: Terry Deng, role: Member }
-    - { name: Felix Ma, role: Member }
-    - { name: Sharvya Verma, role: Member }
-    - { name: Tanishq Patel, role: Member }
+    - { name: Shravya Verma, role: Member }
+    - { name: Daniel Ko, role: Member }
