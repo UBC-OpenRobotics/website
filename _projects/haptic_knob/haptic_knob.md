@@ -66,7 +66,7 @@ The fast motor loop runs at roughly 1 kHz, while the haptic model is updated at 
 
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto my-8">
   <figure class="m-0">
-    <iframe src="https://www.youtube.com/embed/x74LbdN7ew4"
+    <iframe src="https://www.youtube.com/embed/rOcKw9tTKhI"
             title="Haptic Knob demo (latest)"
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -76,7 +76,7 @@ The fast motor loop runs at roughly 1 kHz, while the haptic model is updated at 
     <figcaption class="text-center text-sm text-gray-600 dark:text-gray-400 mt-2">Haptic Knob demo (latest)</figcaption>
   </figure>
   <figure class="m-0">
-    <iframe src="https://www.youtube.com/embed/rOcKw9tTKhI"
+    <iframe src="https://www.youtube.com/embed/x74LbdN7ew4"
             title="Breadboard prototype demo"
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
