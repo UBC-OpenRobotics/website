@@ -54,7 +54,22 @@ permalink: /join/
                     {% endcomment %}
                   </div>
                   <div class="flex-shrink-0">
-                    {% if position.form_link and position.form_link != '' %}
+                    {% assign use_embedded_form = false %}
+                    {% if site.data.info.application-form-api-url and site.data.info.application-form-api-url != '' %}
+                      {% assign use_embedded_form = true %}
+                    {% elsif site.data.info.enable-embedded-application-form == true %}
+                      {% assign use_embedded_form = true %}
+                    {% endif %}
+                    {% if use_embedded_form %}
+                    {% assign target_form = position.form_id | default: position.form_link %}
+                    <a href="{{ '/apply/' | relative_url }}?position={{ position.title | url_encode }}{% if position.project and position.project != '' %}&project={{ position.project | url_encode }}{% endif %}{% if target_form and target_form != '' %}&form={{ target_form | url_encode }}{% endif %}{% if position.form_link and position.form_link != '' %}&fallback={{ position.form_link | url_encode }}{% endif %}"
+                       class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-red-600 hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-red-500 transition-colors">
+                      Apply Now
+                      <svg class="ml-2 -mr-1 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                      </svg>
+                    </a>
+                    {% elsif position.form_link and position.form_link != '' %}
                     <a href="{{ position.form_link }}"
                        target="_blank"
                        rel="noopener noreferrer"

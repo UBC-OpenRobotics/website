@@ -1,0 +1,234 @@
+---
+layout: default
+title: Apply — Open Robotics
+permalink: /apply/
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/application-form.css' | relative_url }}">
+
+<div class="apply-page min-h-screen bg-white dark:bg-[#0f1523] text-gray-900 dark:text-gray-100 pt-28 pb-24 transition-colors duration-200">
+  <div class="container mx-auto px-4 max-w-3xl">
+
+    <!-- Back to Join Page -->
+    <div class="mb-6">
+      <a href="{{ '/join/' | relative_url }}"
+         class="inline-flex items-center text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 transition-colors">
+        <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+        Back to Open Positions
+      </a>
+    </div>
+
+    <!-- Header -->
+    <header class="mb-8">
+      <div id="apply-position-badges" class="hidden flex flex-wrap items-center gap-2 mb-3"></div>
+      <h1 id="apply-form-title" class="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight">
+        Application Form
+      </h1>
+      <p id="apply-form-description" class="mt-3 text-base md:text-lg text-gray-600 dark:text-gray-400 leading-relaxed hidden"></p>
+    </header>
+
+    <!-- Preview Mode Banner (hidden when live Apps Script URL is configured) -->
+    <div id="apply-demo-banner"
+         class="hidden mb-8 rounded-lg border border-amber-400/50 bg-amber-50 dark:bg-amber-950/30 px-4 py-3 text-sm text-amber-900 dark:text-amber-200">
+      <strong class="font-semibold">Preview mode:</strong> Showing sample questions because
+      <code class="px-1 py-0.5 rounded bg-amber-200/60 dark:bg-amber-900/60 text-xs">application-form-api-url</code>
+      is not configured in <code class="px-1 py-0.5 rounded bg-amber-200/60 dark:bg-amber-900/60 text-xs">_data/info.yml</code> yet.
+      Submissions stay local in preview mode.
+    </div>
+
+    <!-- Draft Restored Banner -->
+    <div id="apply-draft-banner"
+         class="hidden mb-6 rounded-lg border border-emerald-500/40 bg-emerald-50 dark:bg-emerald-950/30 px-4 py-3 text-sm text-emerald-900 dark:text-emerald-200 flex items-start justify-between gap-4">
+      <span id="apply-draft-banner-text"></span>
+      <button type="button" id="apply-clear-draft-btn"
+              class="shrink-0 underline font-medium hover:text-emerald-700 dark:hover:text-emerald-100">
+        Start fresh
+      </button>
+    </div>
+
+    <!-- Step Progress Bar -->
+    <div id="apply-progress-wrap" class="hidden mb-10">
+      <div class="flex items-center justify-between text-sm mb-2">
+        <span id="apply-step-label" class="font-medium text-gray-700 dark:text-gray-300"></span>
+        <span id="apply-autosave-status" class="text-xs text-gray-500 dark:text-gray-400"></span>
+      </div>
+      <div class="w-full h-1.5 bg-gray-200 dark:bg-gray-800 rounded-full overflow-hidden">
+        <div id="apply-progress-bar" class="h-full bg-red-600 transition-all duration-300" style="width: 50%"></div>
+      </div>
+    </div>
+
+    <!-- Loading Skeleton -->
+    <div id="apply-loading" class="space-y-8 animate-pulse py-6" aria-live="polite">
+      <div class="space-y-3">
+        <div class="h-5 w-32 bg-gray-200 dark:bg-gray-800 rounded"></div>
+        <div class="h-10 w-full bg-gray-100 dark:bg-gray-800/60 rounded"></div>
+      </div>
+      <div class="space-y-3">
+        <div class="h-5 w-56 bg-gray-200 dark:bg-gray-800 rounded"></div>
+        <div class="h-10 w-full bg-gray-100 dark:bg-gray-800/60 rounded"></div>
+      </div>
+      <div class="space-y-3">
+        <div class="h-5 w-44 bg-gray-200 dark:bg-gray-800 rounded"></div>
+        <div class="h-32 w-full bg-gray-100 dark:bg-gray-800/60 rounded"></div>
+      </div>
+    </div>
+
+    <!-- Load Error State -->
+    <div id="apply-error" class="hidden rounded-lg border border-red-500/50 bg-red-50 dark:bg-red-950/30 p-6 text-center">
+      <h2 class="text-xl font-bold text-red-700 dark:text-red-400 mb-2">Couldn't load the application form</h2>
+      <p id="apply-error-message" class="text-sm text-gray-700 dark:text-gray-300 mb-5"></p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <button type="button" id="apply-retry-btn"
+                class="px-5 py-2.5 rounded-md bg-red-600 hover:bg-red-700 text-white text-sm font-medium transition-colors">
+          Try Again
+        </button>
+        <a id="apply-fallback-link" href="#" target="_blank" rel="noopener noreferrer"
+           class="hidden px-5 py-2.5 rounded-md border border-gray-300 dark:border-gray-600 text-gray-800 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 text-sm font-medium transition-colors">
+          Open Google Form Directly
+        </a>
+      </div>
+    </div>
+
+    <!-- Dynamic Multi-Step Form -->
+    <form id="apply-form" class="hidden" novalidate>
+      <!-- Section Heading -->
+      <div id="apply-section-header" class="mb-8 hidden">
+        <h2 id="apply-section-title" class="text-2xl font-bold text-gray-900 dark:text-white"></h2>
+        <p id="apply-section-desc" class="mt-1.5 text-sm text-gray-600 dark:text-gray-400"></p>
+      </div>
+
+      <!-- Questions Container -->
+      <div id="apply-fields" class="space-y-10"></div>
+
+      <!-- Form-level Submit Error -->
+      <div id="apply-submit-error"
+           role="alert"
+           class="hidden mt-8 rounded-lg border border-red-500/60 bg-red-50 dark:bg-red-950/40 px-4 py-3 text-sm text-red-700 dark:text-red-300"></div>
+
+      <!-- Bottom Action Bar (matches Figma: Back on left; Save, Continue, Submit on right) -->
+      <div class="mt-12 pt-6 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <button type="button" id="apply-back-btn"
+                  class="apply-btn-back hidden px-7 py-2.5 rounded-md text-sm font-medium bg-gray-200 hover:bg-gray-300 text-gray-800 dark:bg-[#23262d] dark:hover:bg-[#2e323b] dark:text-gray-200 transition-colors">
+            Back
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 ml-auto">
+          <button type="button" id="apply-save-btn"
+                  class="px-7 py-2.5 rounded-md text-sm font-medium bg-[#f25c5c] hover:bg-[#e14949] text-white transition-colors">
+            Save
+          </button>
+          <button type="button" id="apply-continue-btn"
+                  class="px-7 py-2.5 rounded-md text-sm font-medium bg-[#dc2626] hover:bg-[#b91c1c] text-white transition-colors">
+            Continue
+          </button>
+          <button type="submit" id="apply-submit-btn"
+                  class="hidden px-7 py-2.5 rounded-md text-sm font-medium bg-[#c81e1e] hover:bg-[#991b1b] text-white transition-colors inline-flex items-center gap-2">
+            <span id="apply-submit-label">Submit</span>
+            <svg id="apply-submit-spinner" class="hidden w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </form>
+
+    <!-- Submission Confirmation Screen -->
+    <div id="apply-success" class="hidden rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900/60 p-10 text-center">
+      <div class="w-14 h-14 rounded-full bg-green-100 dark:bg-green-900/40 text-green-600 dark:text-green-400 flex items-center justify-center mx-auto mb-5">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+      <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-3">Application Submitted</h2>
+      <p id="apply-success-message" class="text-gray-600 dark:text-gray-300 max-w-lg mx-auto mb-8"></p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="{{ '/join/' | relative_url }}"
+           class="px-6 py-3 rounded-md bg-red-600 hover:bg-red-700 text-white font-medium transition-colors">
+          Back to Open Positions
+        </a>
+        <a href="{{ '/' | relative_url }}"
+           class="px-6 py-3 rounded-md border border-gray-300 dark:border-gray-700 text-gray-800 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 font-medium transition-colors">
+          Return Home
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Save & Continue Later Modal -->
+<div id="apply-save-modal"
+     class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="apply-save-modal-title">
+  <div class="w-full max-w-md rounded-xl bg-white dark:bg-[#151c2c] border border-gray-200 dark:border-gray-700 shadow-2xl p-6">
+    <div class="flex items-start justify-between mb-3">
+      <h3 id="apply-save-modal-title" class="text-xl font-bold text-gray-900 dark:text-white">
+        Save your progress
+      </h3>
+      <button type="button" id="apply-save-modal-close"
+              class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 p-1"
+              aria-label="Close">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+      Your answers are already saved automatically in this browser.
+      Want to continue on another device? Save a private resume link (and optionally email it to yourself).
+    </p>
+    <p class="text-xs text-gray-500 dark:text-gray-400 mb-4">
+      Note: Uploaded PDF files are not stored in drafts and will need to be re-attached before submitting.
+    </p>
+
+    <div id="apply-save-email-section">
+      <label for="apply-draft-email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
+        Email address (optional)
+      </label>
+      <input type="email" id="apply-draft-email" placeholder="you@student.ubc.ca"
+             class="apply-input-line w-full mb-4 text-sm">
+
+      <div id="apply-save-modal-status" class="hidden text-sm mb-4 rounded-md px-3 py-2"></div>
+
+      <div id="apply-resume-link-wrap" class="hidden mb-4">
+        <label class="block text-xs font-medium text-gray-500 dark:text-gray-400 mb-1">Private resume link</label>
+        <div class="flex gap-2">
+          <input type="text" id="apply-resume-link-input" readonly
+                 class="flex-1 text-xs px-3 py-2 rounded border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-gray-800 dark:text-gray-200">
+          <button type="button" id="apply-copy-link-btn"
+                  class="px-3 py-2 rounded bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-xs font-medium text-gray-800 dark:text-gray-100">
+            Copy
+          </button>
+        </div>
+      </div>
+
+      <div class="flex justify-end gap-3 mt-2">
+        <button type="button" id="apply-save-modal-done"
+                class="px-4 py-2 rounded-md text-sm font-medium bg-gray-200 dark:bg-gray-800 text-gray-800 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-700 transition-colors">
+          Done
+        </button>
+        <button type="button" id="apply-save-remote-btn"
+                class="px-5 py-2 rounded-md text-sm font-medium bg-red-600 hover:bg-red-700 text-white transition-colors">
+          Generate &amp; Email Link
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Configuration passed from Jekyll _data/info.yml -->
+<script>
+  window.OPBOTS_APPLICATION_CONFIG = {
+    apiUrl: {{ site.data.info.application-form-api-url | default: "" | jsonify }},
+    baseUrl: {{ site.baseurl | default: "" | jsonify }}
+  };
+</script>
+<script src="{{ '/assets/js/application-form.js' | relative_url }}"></script>

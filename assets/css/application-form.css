@@ -1,0 +1,211 @@
+/* Embedded Application Form — matches Figma design (Issue #68) */
+
+.apply-page {
+  font-family: 'Inter', sans-serif;
+}
+
+.apply-page button {
+  font-family: 'Inter', sans-serif !important;
+}
+
+/* Short-answer single bottom border (Figma: Name, Why do you want to join?) */
+.apply-input-line {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid rgba(220, 38, 38, 0.7);
+  padding: 0.5rem 0 0.6rem;
+  font-size: 0.975rem;
+  color: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.apply-input-line::placeholder,
+.apply-textarea::placeholder {
+  color: #9ca3af;
+}
+
+.dark .apply-input-line::placeholder,
+.dark .apply-textarea::placeholder {
+  color: #6b7280;
+}
+
+.apply-input-line:focus {
+  outline: none;
+  border-bottom-color: #ef4444;
+  box-shadow: 0 1px 0 0 #ef4444;
+}
+
+/* Long-answer full red-bordered box (Figma: Technical question 1) */
+.apply-textarea {
+  width: 100%;
+  min-height: 5.5rem;
+  background: transparent;
+  border: 1.5px solid rgba(220, 38, 38, 0.7);
+  border-radius: 2px;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.975rem;
+  line-height: 1.5;
+  color: inherit;
+  resize: vertical;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.apply-textarea:focus {
+  outline: none;
+  border-color: #ef4444;
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.45);
+}
+
+/* Dropdown select */
+.apply-select {
+  width: 100%;
+  background: transparent;
+  border: 1.5px solid rgba(220, 38, 38, 0.7);
+  border-radius: 2px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.975rem;
+  color: inherit;
+  cursor: pointer;
+}
+
+.dark .apply-select option {
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+.apply-select:focus {
+  outline: none;
+  border-color: #ef4444;
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.45);
+}
+
+/* Custom red radio buttons (Figma: Multiple choice question) */
+.apply-choice-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  padding: 0.35rem 0;
+  color: #4b5563;
+  transition: color 0.15s ease;
+}
+
+.dark .apply-choice-label {
+  color: #9ca3af;
+}
+
+.apply-choice-label:hover,
+.apply-choice-label.is-selected {
+  color: #111827;
+}
+
+.dark .apply-choice-label:hover,
+.dark .apply-choice-label.is-selected {
+  color: #f9fafb;
+}
+
+.apply-radio {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  border: 1.5px solid #6b7280;
+  background: transparent;
+  flex-shrink: 0;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.apply-choice-label:hover .apply-radio {
+  border-color: #dc2626;
+}
+
+.apply-radio:checked {
+  border-color: #dc2626;
+  background-color: #dc2626;
+}
+
+.apply-radio:focus-visible {
+  outline: 2px solid #ef4444;
+  outline-offset: 2px;
+}
+
+/* Custom red checkboxes */
+.apply-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 3px;
+  border: 1.5px solid #6b7280;
+  background: transparent;
+  flex-shrink: 0;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.apply-choice-label:hover .apply-checkbox {
+  border-color: #dc2626;
+}
+
+.apply-checkbox:checked {
+  border-color: #dc2626;
+  background-color: #dc2626;
+}
+
+.apply-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 5px;
+  height: 9px;
+  border: solid #ffffff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.apply-checkbox:focus-visible {
+  outline: 2px solid #ef4444;
+  outline-offset: 2px;
+}
+
+/* PDF File upload dropzone (Figma: File upload) */
+.apply-dropzone {
+  width: 100%;
+  min-height: 11.5rem;
+  border: 1.5px solid rgba(220, 38, 38, 0.7);
+  border-radius: 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.apply-dropzone:hover,
+.apply-dropzone.is-dragover {
+  border-color: #ef4444;
+  background-color: rgba(220, 38, 38, 0.06);
+}
+
+.dark .apply-dropzone:hover,
+.dark .apply-dropzone.is-dragover {
+  background-color: rgba(220, 38, 38, 0.12);
+}
+
+/* Validation error highlight */
+.apply-field-group.has-error .apply-input-line,
+.apply-field-group.has-error .apply-textarea,
+.apply-field-group.has-error .apply-select,
+.apply-field-group.has-error .apply-dropzone {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.5);
+}

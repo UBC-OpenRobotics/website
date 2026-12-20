@@ -14,3 +14,10 @@ sponsor-form-link: https://forms.gle/ntm226bTbMh2dCgh7
 num-active-members: 50
 num-active-projects: 5
 num-years-of-excellence: 10
+
+# Embedded application form (Issue #68 — see docs/application-form.md):
+# Paste your deployed Google Apps Script Web App URL (https://script.google.com/macros/s/.../exec)
+# Once set (or when enable-embedded-application-form is true), Join page "Apply Now" buttons
+# direct applicants to /apply/ instead of external Google Forms.
+enable-embedded-application-form: false
+application-form-api-url: ""

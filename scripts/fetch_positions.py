@@ -54,6 +54,7 @@ def parse_positions(csv_content):
             'title': row.get('Position', '').strip(),
             'quantity': int(row.get('Quantity', '0')),
             'form_link': row.get('Form Link', '').strip(),
+            'form_id': row.get('Form ID', '').strip(),
             'description': row.get('Description', '').strip(),
             'project' : row.get('Project', '').strip()
         }
@@ -84,6 +85,8 @@ def generate_position_files(positions, output_dir):
             'project' : position['project'],
             'order': idx + 1
         }
+        if position['form_id']:
+            frontmatter['form_id'] = position['form_id']
 
         with open(filepath, 'w') as f:
             f.write('---\n')
